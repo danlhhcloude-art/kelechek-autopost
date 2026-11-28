@@ -483,5 +483,15 @@
     "cut": "story",
     "hook": "words",
     "end": "classic"
+  },
+  {
+    "theme": "sunset",
+    "deco": "dots",
+    "sub": "marker",
+    "exit": "shrink",
+    "layout": "left",
+    "cut": "classic",
+    "hook": "type",
+    "end": "curtain"
   }
 ]
