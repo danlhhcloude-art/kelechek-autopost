@@ -571,7 +571,20 @@
       "media/threads/tip.png"
     ],
     "tag": "Бизнес Бишкек",
-    "threads_id": "18097425668388668"
+    "threads_id": "18097425668388668",
+    "ig_posted_at": "2026-11-29T21:20:20+00:00",
+    "ig_media_id": "18245012014316094",
+    "threads_video_id": "17958423246036283",
+    "style": {
+      "theme": "emerald",
+      "deco": "grid",
+      "sub": "box",
+      "exit": "lift",
+      "layout": "classic",
+      "cut": "punchy",
+      "hook": "rise",
+      "end": "classic"
+    }
   },
   {
     "topic": "repeat-clients",

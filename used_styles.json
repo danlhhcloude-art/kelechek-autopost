@@ -493,5 +493,15 @@
     "cut": "classic",
     "hook": "type",
     "end": "curtain"
+  },
+  {
+    "theme": "emerald",
+    "deco": "grid",
+    "sub": "box",
+    "exit": "lift",
+    "layout": "classic",
+    "cut": "punchy",
+    "hook": "rise",
+    "end": "classic"
   }
 ]
