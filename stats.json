@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T17:29:45+00:00",
+  "updated_at": "2026-11-29T11:48:00+00:00",
   "account": {
-    "views": 25,
+    "views": 13,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1311,7 +1311,7 @@
     }
   ],
   "instagram": {
-    "updated_at": "2026-11-28T17:30:34+00:00",
+    "updated_at": "2026-11-29T11:49:36+00:00",
     "reels": [
       {
         "ig_media_id": "18091979288669737",
@@ -1801,6 +1801,29 @@
         "likes": 0,
         "comments": 0,
         "url": "https://www.instagram.com/reel/DgQswXnhY1U/",
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0
+      },
+      {
+        "ig_media_id": "18658890853037951",
+        "posted_at": "2026-11-28T20:55:53+00:00",
+        "topic": "staff-left",
+        "text": "Представьте: администратор уволился, и вместе с его телефоном ушла вся переписка. Кто что ",
+        "style": {
+          "theme": "sunset",
+          "deco": "dots",
+          "sub": "marker",
+          "exit": "shrink",
+          "layout": "left",
+          "cut": "classic",
+          "hook": "type",
+          "end": "curtain"
+        },
+        "likes": 0,
+        "comments": 0,
+        "url": "https://www.instagram.com/reel/DgTKQwuTzLG/",
         "views": 0,
         "reach": 0,
         "saved": 0,
