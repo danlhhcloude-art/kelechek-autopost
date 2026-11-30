@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:22:53+00:00",
+  "updated_at": "2026-11-30T18:59:20+00:00",
   "account": {},
   "posts": [
     {
@@ -604,63 +604,35 @@
     }
   ],
   "instagram": {
-    "updated_at": "2026-11-30T13:23:36+00:00",
+    "updated_at": "2026-11-30T18:59:31+00:00",
     "reels": [
       {
         "ig_media_id": "18091979288669737",
         "posted_at": "2026-10-01T16:30:08+00:00",
         "topic": "intro-offer",
         "text": "Бишкек, вы до сих пор платите за рекламный ролик как за съёмку фильма?\n\nЭто Kelechek AI. Д",
-        "style": null,
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/Dd9VzKNgAwF/",
-        "views": 3,
-        "reach": 4,
-        "saved": 0,
-        "shares": 0
+        "style": null
       },
       {
         "ig_media_id": "18075607160742661",
         "posted_at": "2026-10-02T13:08:43+00:00",
         "topic": "automation-proof",
         "text": "Признание: этот пост написал и опубликовал не человек.\n\nВесь аккаунт Kelechek AI ведёт авт",
-        "style": null,
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/Dd_jk1RDs9Y/",
-        "views": 2,
-        "reach": 2,
-        "saved": 0,
-        "shares": 0
+        "style": null
       },
       {
         "ig_media_id": "17905830249589772",
         "posted_at": "2026-10-03T14:05:28+00:00",
         "topic": "lead-magnet",
         "text": "Давайте эксперимент.\n\nНапишите в комментариях, чем занимается ваш бизнес в Бишкеке. Одной ",
-        "style": null,
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DeCO3R_AG-P/",
-        "views": 1,
-        "reach": 1,
-        "saved": 0,
-        "shares": 0
+        "style": null
       },
       {
         "ig_media_id": "17909927568557965",
         "posted_at": "2026-10-04T13:24:25+00:00",
         "topic": "region",
         "text": "Непопулярное мнение: бизнес в Бишкеке чаще теряет клиентов не из-за цены, а из-за того, чт",
-        "style": null,
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DeEu-CyjUpL/",
-        "views": 1,
-        "reach": 1,
-        "saved": 0,
-        "shares": 0
+        "style": null
       },
       {
         "ig_media_id": "18080846705476620",
@@ -676,14 +648,7 @@
           "cut": "zoomcut",
           "hook": "drop",
           "end": "classic"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DffY3eNjEcp/",
-        "views": 1,
-        "reach": 1,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18075354815760081",
@@ -699,14 +664,7 @@
           "cut": "punchy",
           "hook": "type",
           "end": "curtain"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DfiditNDF1C/",
-        "views": 2,
-        "reach": 2,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18079518674450953",
@@ -722,14 +680,7 @@
           "cut": "classic",
           "hook": "rise",
           "end": "classic"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DfkxEpXjNCz/",
-        "views": 4,
-        "reach": 4,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18451466077126217",
@@ -745,14 +696,7 @@
           "cut": "story",
           "hook": "drop",
           "end": "curtain"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DfnT8c2FGjo/",
-        "views": 1,
-        "reach": 3,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18018287909957631",
@@ -768,14 +712,7 @@
           "cut": "slam",
           "hook": "type",
           "end": "classic"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/Dfp83lWjoa_/",
-        "views": 3,
-        "reach": 3,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18119932793101227",
@@ -791,14 +728,7 @@
           "cut": "whip",
           "hook": "words",
           "end": "curtain"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DfsfpemFSTF/",
-        "views": 0,
-        "reach": 1,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "17916245832489691",
@@ -814,14 +744,7 @@
           "cut": "punchy",
           "hook": "drop",
           "end": "classic"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DfxhdqCjbP6/",
-        "views": 0,
-        "reach": 0,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "17917481637552421",
@@ -837,14 +760,7 @@
           "cut": "classic",
           "hook": "type",
           "end": "curtain"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/Df0eWeGjxtu/",
-        "views": 0,
-        "reach": 0,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18367499149247710",
@@ -860,14 +776,7 @@
           "cut": "zoomcut",
           "hook": "words",
           "end": "classic"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/Df27bNBDxER/",
-        "views": 0,
-        "reach": 1,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18360127912221478",
@@ -883,14 +792,7 @@
           "cut": "whip",
           "hook": "drop",
           "end": "curtain"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/Df5dwTWEn1F/",
-        "views": 2,
-        "reach": 2,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18111831119225235",
@@ -906,14 +808,7 @@
           "cut": "story",
           "hook": "rise",
           "end": "classic"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/Df8DNpaiQTS/",
-        "views": 1,
-        "reach": 2,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18060584078569927",
@@ -929,14 +824,7 @@
           "cut": "classic",
           "hook": "type",
           "end": "curtain"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/Df-k9kkjV23/",
-        "views": 2,
-        "reach": 2,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18478432306137917",
@@ -952,14 +840,7 @@
           "cut": "zoomcut",
           "hook": "words",
           "end": "classic"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DgBC-C5AXnI/",
-        "views": 2,
-        "reach": 1,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18213045574370692",
@@ -975,14 +856,7 @@
           "cut": "punchy",
           "hook": "rise",
           "end": "curtain"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DgDpl36mTyw/",
-        "views": 1,
-        "reach": 1,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18058746425583625",
@@ -998,14 +872,7 @@
           "cut": "story",
           "hook": "drop",
           "end": "classic"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DgGtFDQEhIZ/",
-        "views": 1,
-        "reach": 1,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18138597772656998",
@@ -1021,14 +888,7 @@
           "cut": "classic",
           "hook": "words",
           "end": "curtain"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DgJFllLFWr2/",
-        "views": 0,
-        "reach": 0,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18122391206000678",
@@ -1044,14 +904,7 @@
           "cut": "whip",
           "hook": "type",
           "end": "classic"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DgLmnEWiYBk/",
-        "views": 0,
-        "reach": 0,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18102237716558184",
@@ -1067,14 +920,7 @@
           "cut": "slam",
           "hook": "drop",
           "end": "curtain"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DgOKJJfBgIK/",
-        "views": 0,
-        "reach": 0,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18157699993606458",
@@ -1090,14 +936,7 @@
           "cut": "story",
           "hook": "words",
           "end": "classic"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DgQswXnhY1U/",
-        "views": 0,
-        "reach": 0,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18658890853037951",
@@ -1113,14 +952,7 @@
           "cut": "classic",
           "hook": "type",
           "end": "curtain"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DgTKQwuTzLG/",
-        "views": 0,
-        "reach": 0,
-        "saved": 0,
-        "shares": 0
+        }
       },
       {
         "ig_media_id": "18245012014316094",
@@ -1136,14 +968,7 @@
           "cut": "punchy",
           "hook": "rise",
           "end": "classic"
-        },
-        "likes": 0,
-        "comments": 0,
-        "url": "https://www.instagram.com/reel/DgVx3MnBjnp/",
-        "views": 0,
-        "reach": 0,
-        "saved": 0,
-        "shares": 0
+        }
       }
     ]
   }
