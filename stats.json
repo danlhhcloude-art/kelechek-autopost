@@ -1,1317 +1,610 @@
 {
-  "updated_at": "2026-11-29T17:39:59+00:00",
-  "account": {
-    "views": 14,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "followers_count": 2
-  },
+  "updated_at": "2026-11-30T13:22:53+00:00",
+  "account": {},
   "posts": [
     {
       "threads_id": "18105325730612871",
       "posted_at": "2026-10-01T12:23:59+00:00",
       "topic": "intro-offer",
-      "text": "Бишкек, вы до сих пор платите за рекламный ролик как за съёмку фильма?",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/Dd85taCm5qu",
-      "views": 18,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Бишкек, вы до сих пор платите за рекламный ролик как за съёмку фильма?"
     },
     {
       "threads_id": "18117105628955732",
       "posted_at": "2026-10-02T03:15:14+00:00",
       "topic": "automation-proof",
-      "text": "Признание: этот пост написал и опубликовал не человек.",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/Dd-fr6Lm2TS",
-      "views": 26,
-      "likes": 0,
-      "replies": 4,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Признание: этот пост написал и опубликовал не человек."
     },
     {
       "threads_id": "18037185164652957",
       "posted_at": "2026-10-02T07:10:52+00:00",
       "topic": "lead-magnet",
-      "text": "Давайте эксперимент.",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/Dd-6qyzFot7",
-      "views": 9,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Давайте эксперимент."
     },
     {
       "threads_id": "17915895981453327",
       "posted_at": "2026-10-02T12:22:17+00:00",
       "topic": "region",
-      "text": "Непопулярное мнение: бизнес в Бишкеке чаще теряет клиентов не из-за цены, а из-за того, чт",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/Dd_eTrpGz6F",
-      "views": 6,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Непопулярное мнение: бизнес в Бишкеке чаще теряет клиентов не из-за цены, а из-за того, чт"
     },
     {
       "threads_id": "18104856821457696",
       "posted_at": "2026-10-03T03:21:14+00:00",
       "topic": "mini-reel",
-      "text": "Вам не нужен «пакет на месяц». Нужен один ролик, который не стыдно выложить.",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeBFLyyG8Ee",
-      "views": 7,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Вам не нужен «пакет на месяц». Нужен один ролик, который не стыдно выложить."
     },
     {
       "threads_id": "18168488614474133",
       "posted_at": "2026-10-03T07:14:17+00:00",
       "topic": "automation",
-      "text": "Ваш менеджер отвечает в WhatsApp одно и то же 40 раз в день. «Сколько стоит?», «Где вы нах",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeBf2xrFXrX",
-      "views": 32,
-      "likes": 0,
-      "replies": 2,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Ваш менеджер отвечает в WhatsApp одно и то же 40 раз в день. «Сколько стоит?», «Где вы нах"
     },
     {
       "threads_id": "17989402913866499",
       "posted_at": "2026-10-03T14:02:47+00:00",
       "topic": "mini-whatsapp",
-      "text": "Клиент написал в WhatsApp в 23:40. Вы ответили утром. Он уже купил у соседей.",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeCOmmukSIM",
-      "views": 45,
-      "likes": 0,
-      "replies": 2,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Клиент написал в WhatsApp в 23:40. Вы ответили утром. Он уже купил у соседей."
     },
     {
       "threads_id": "18104396696527159",
       "posted_at": "2026-10-04T04:30:08+00:00",
       "topic": "automation-proof",
-      "text": "Отчёт робота за первые дни. Без прикрас.",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeDx3RGG_6O",
-      "views": 4,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Отчёт робота за первые дни. Без прикрас."
     },
     {
       "threads_id": "18077097869472401",
       "posted_at": "2026-10-04T10:59:44+00:00",
       "topic": "meeting",
-      "text": "Не доверяете ИИ и тем, кто «всё сделает онлайн»? Правильно делаете.",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeEecitFZnp",
-      "views": 36,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Не доверяете ИИ и тем, кто «всё сделает онлайн»? Правильно делаете."
     },
     {
       "threads_id": "18468323050188624",
       "posted_at": "2026-10-04T12:21:58+00:00",
       "topic": "ai-video",
-      "text": "Скажу то, что не нравится видеографам: для рилсов и рекламы в соцсетях дорогая съёмка уже ",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeEn2zKoOfA",
-      "views": 11,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Скажу то, что не нравится видеографам: для рилсов и рекламы в соцсетях дорогая съёмка уже "
     },
     {
       "threads_id": "17904714771665452",
       "posted_at": "2026-10-04T15:03:18+00:00",
       "topic": "honest",
-      "text": "Портфолио у нас пока нет, скрывать не буду. Только начали.",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeE6U0-mwv-",
-      "views": 26,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Портфолио у нас пока нет, скрывать не буду. Только начали."
     },
     {
       "threads_id": "18011734868969008",
       "posted_at": "2026-10-04T18:18:33+00:00",
       "topic": "automation-proof",
-      "text": "Этот пост вышел, пока я пил чай. Сам не нажимал ничего, он стоял в очереди и опубликовался",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeFQq1ams_k",
-      "views": 17,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Этот пост вышел, пока я пил чай. Сам не нажимал ничего, он стоял в очереди и опубликовался"
     },
     {
       "threads_id": "18143459614501860",
       "posted_at": "2026-10-05T03:21:17+00:00",
       "topic": "question",
-      "text": "Вопрос к тем, у кого свой бизнес в Бишкеке.",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeGOx6vlqmi",
-      "views": 83,
-      "likes": 1,
-      "replies": 2,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Вопрос к тем, у кого свой бизнес в Бишкеке."
     },
     {
       "threads_id": "18110117738244268",
       "posted_at": "2026-10-05T07:21:50+00:00",
       "topic": "meeting",
-      "text": "Чаще всего меня спрашивают: «это вообще работает или развод?»",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeGqT86lk_Y",
-      "views": 7,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Чаще всего меня спрашивают: «это вообще работает или развод?»"
     },
     {
       "threads_id": "18079461044374120",
       "posted_at": "2026-10-05T12:22:19+00:00",
       "topic": "ai-video",
-      "text": "Видео про товар без фотосессии. Ведущий, который говорит на кыргызском. Несколько варианто",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeHMslWFuTd",
-      "views": 14,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Видео про товар без фотосессии. Ведущий, который говорит на кыргызском. Несколько варианто"
     },
     {
       "threads_id": "17993375394109720",
       "posted_at": "2026-10-06T03:20:36+00:00",
       "topic": "honest",
-      "text": "В комментариях спросили, есть ли тут вообще живой человек.",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeIzfv6G1g3",
-      "views": 5,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "В комментариях спросили, есть ли тут вообще живой человек."
     },
     {
       "threads_id": "18139885378722954",
       "posted_at": "2026-10-06T07:19:10+00:00",
       "topic": "tip",
-      "text": "Частая ошибка: хотеть от ИИ «помощника на всё».",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeJOzF1FWT_",
-      "views": 15,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Частая ошибка: хотеть от ИИ «помощника на всё»."
     },
     {
       "threads_id": "18171720499457607",
       "posted_at": "2026-10-06T12:23:17+00:00",
       "topic": "lost-leads",
-      "text": "Есть утечка, которую не видно ни в одном отчёте.",
-      "media_type": "CAROUSEL_ALBUM",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeJxlxyFShk",
-      "views": 5,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Есть утечка, которую не видно ни в одном отчёте."
     },
     {
       "threads_id": "18145105522600858",
       "posted_at": "2026-10-07T03:21:32+00:00",
       "topic": "ai-approve",
-      "text": "Многие боятся отдать переписку с клиентами ИИ. И правильно, сразу доверять не надо.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeLYY7PlPZH",
-      "views": 41,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Многие боятся отдать переписку с клиентами ИИ. И правильно, сразу доверять не надо."
     },
     {
       "threads_id": "18151126939528247",
       "posted_at": "2026-10-07T07:20:10+00:00",
       "topic": "target-boost",
-      "text": "Кнопка «Продвигать» в Instagram, наверное, самая дорогая кнопка для малого бизнеса.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeLzsilluZ1",
-      "views": 6,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Кнопка «Продвигать» в Instagram, наверное, самая дорогая кнопка для малого бизнеса."
     },
     {
       "threads_id": "17912372229498118",
       "posted_at": "2026-10-07T12:22:40+00:00",
       "topic": "ai-analytics",
-      "text": "Реклама идёт сразу в Instagram, TikTok и Google, а заявки потом падают в WhatsApp и в табл",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeMWT5Vm0iF",
-      "views": 18,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Реклама идёт сразу в Instagram, TikTok и Google, а заявки потом падают в WhatsApp и в табл"
     },
     {
       "threads_id": "17993026071020610",
       "posted_at": "2026-10-08T14:38:48+00:00",
       "topic": "booking-site",
-      "text": "Барбершоп, салон, стоматология. Запись до сих пор через WhatsApp: «а на завтра есть время?",
-      "media_type": "CAROUSEL_ALBUM",
-      "url": "https://www.threads.com/@kelechek_ai/post/DePKsKDG6VT",
-      "views": 1,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Барбершоп, салон, стоматология. Запись до сих пор через WhatsApp: «а на завтра есть время?"
     },
     {
       "threads_id": "18103939028635075",
       "posted_at": "2026-10-09T03:21:40+00:00",
       "topic": "target-offer",
-      "text": "Вопрос к бизнесу в Бишкеке: сколько заявок принесла ваша последняя реклама в Instagram? Ес",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeQh_c1mxSN",
-      "views": 15,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Вопрос к бизнесу в Бишкеке: сколько заявок принесла ваша последняя реклама в Instagram? Ес"
     },
     {
       "threads_id": "18190896025408740",
       "posted_at": "2026-10-09T03:22:59+00:00",
       "topic": "ai-search",
-      "text": "Всё больше людей не гуглят, а спрашивают у ChatGPT: «где в Бишкеке хорошая стоматология» и",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeQiJLGjb6V",
-      "views": 53,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Всё больше людей не гуглят, а спрашивают у ChatGPT: «где в Бишкеке хорошая стоматология» и"
     },
     {
       "threads_id": "18142301704613273",
       "posted_at": "2026-10-09T07:20:13+00:00",
       "topic": "three-types",
-      "text": "Все, кто пишет бизнесу, делятся на три типа. Новые люди с вопросами. Ваши клиенты, у котор",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeQ9Si4G01A",
-      "views": 1,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Все, кто пишет бизнесу, делятся на три типа. Новые люди с вопросами. Ваши клиенты, у котор"
     },
     {
       "threads_id": "18075907964451066",
       "posted_at": "2026-10-09T12:23:30+00:00",
       "topic": "ai-same",
-      "text": "Сейчас все делают презентации через ИИ, и они все на одно лицо. Те же шаблоны, те же карти",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeRf_uXkYzN",
-      "views": 1,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Сейчас все делают презентации через ИИ, и они все на одно лицо. Те же шаблоны, те же карти"
     },
     {
       "threads_id": "18129628627751709",
       "posted_at": "2026-10-10T03:20:02+00:00",
       "topic": "night-messages",
-      "text": "Сам часто пишу в магазины вечером, после работы. И почти никто не отвечает до утра.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeTGmQCGzML",
-      "views": 50,
-      "likes": 0,
-      "replies": 2,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Сам часто пишу в магазины вечером, после работы. И почти никто не отвечает до утра."
     },
     {
       "threads_id": "18119371507954932",
       "posted_at": "2026-10-10T07:17:20+00:00",
       "topic": "delivery",
-      "text": "Если у вас доставка, клиенту важно одно: когда привезут. И он пишет это каждые 20 минут)",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeThwZoFtBY",
-      "views": 8,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Если у вас доставка, клиенту важно одно: когда привезут. И он пишет это каждые 20 минут)"
     },
     {
       "threads_id": "17933542860147770",
       "posted_at": "2026-10-10T12:21:49+00:00",
       "topic": "fear-ai",
-      "text": "Многие боятся, что ИИ будет отвечать клиентам как робот и всё испортит.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeUEmd0m16j",
-      "views": 57,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Многие боятся, что ИИ будет отвечать клиентам как робот и всё испортит."
     },
     {
       "threads_id": "17958076551015610",
       "posted_at": "2026-10-11T03:21:04+00:00",
       "topic": "one-video",
-      "text": "Одно хорошее видео в месяц или короткое каждый день?",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeVrgqyjT_0",
-      "views": 30,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Одно хорошее видео в месяц или короткое каждый день?"
     },
     {
       "threads_id": "18420726547155650",
       "posted_at": "2026-10-11T07:18:29+00:00",
       "topic": "language",
-      "text": "Думаю, на каком языке вести рекламу в Бишкеке. На русском привычнее, на кыргызском ближе м",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeWGrW0kT9F",
-      "views": 36,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Думаю, на каком языке вести рекламу в Бишкеке. На русском привычнее, на кыргызском ближе м"
     },
     {
       "threads_id": "18016496876959268",
       "posted_at": "2026-10-11T12:22:17+00:00",
       "topic": "offer",
-      "text": "Как у нас устроены 15 дней, по-простому.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeWpeHDm7e6",
-      "views": 21,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Как у нас устроены 15 дней, по-простому."
     },
     {
       "threads_id": "18056574581814125",
       "posted_at": "2026-10-12T03:21:55+00:00",
       "topic": "price-in-dm",
-      "text": "Пишу под постом «сколько стоит?», а мне отвечают: «написали вам в директ». Открываю директ",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeYQaFVlhyN",
-      "views": 62,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Пишу под постом «сколько стоит?», а мне отвечают: «написали вам в директ». Открываю директ"
     },
     {
       "threads_id": "17868640485660865",
       "posted_at": "2026-10-12T06:23:20+00:00",
       "topic": "staff-left",
-      "text": "Представьте: администратор уволился, и вместе с его телефоном ушла вся переписка. Кто что ",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeYlKcQEUdw",
-      "views": 22,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Представьте: администратор уволился, и вместе с его телефоном ушла вся переписка. Кто что "
     },
     {
       "threads_id": "18097425668388668",
       "posted_at": "2026-10-12T12:22:52+00:00",
       "topic": "video-brief",
-      "text": "Перед тем как заказывать видео, ответьте себе на пару вопросов.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeZOUCXFjqt",
-      "views": 8,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Перед тем как заказывать видео, ответьте себе на пару вопросов."
     },
     {
       "threads_id": "17974626626940584",
       "posted_at": "2026-10-13T03:21:55+00:00",
       "topic": "repeat-clients",
-      "text": "Клиент постригся, остался доволен и пропал на полгода. Не ушёл к другим, просто забыл.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/Dea1M5slgcJ",
-      "views": 42,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Клиент постригся, остался доволен и пропал на полгода. Не ушёл к другим, просто забыл."
     },
     {
       "threads_id": "18368810797244256",
       "posted_at": "2026-10-13T06:23:06+00:00",
       "topic": "2gis-card",
-      "text": "Многие в Бишкеке ищут кафе и салоны через 2ГИС. Открываешь карточку, а там три старых фото",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DebJ8FVFoAR",
-      "views": 44,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Многие в Бишкеке ищут кафе и салоны через 2ГИС. Открываешь карточку, а там три старых фото"
     },
     {
       "threads_id": "18133483450663829",
       "posted_at": "2026-10-13T12:22:50+00:00",
       "topic": "menu-video",
-      "text": "Зашёл в кафе, меню на стене, фото блюд сняты лет пять назад. Еда вкусная, а по фото не ска",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DebzGkgm5gR",
-      "views": 8,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Зашёл в кафе, меню на стене, фото блюд сняты лет пять назад. Еда вкусная, а по фото не ска"
     },
     {
       "threads_id": "17990329920115641",
       "posted_at": "2026-10-14T03:22:30+00:00",
       "topic": "instagram-dead",
-      "text": "Часто слышу, что Instagram умер и никто ничего не смотрит.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DedaDoAm5ot",
-      "views": 25,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Часто слышу, что Instagram умер и никто ничего не смотрит."
     },
     {
       "threads_id": "18105346160253938",
       "posted_at": "2026-10-14T06:22:17+00:00",
       "topic": "small-business",
-      "text": "Мне интереснее работать с небольшим бизнесом, чем с крупным. Решение принимает один челове",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/Deduolbm4qz",
-      "views": 1,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Мне интереснее работать с небольшим бизнесом, чем с крупным. Решение принимает один челове"
     },
     {
       "threads_id": "18108197414581197",
       "posted_at": "2026-10-14T12:23:15+00:00",
       "topic": "routine",
-      "text": "Если спросить владельца салона, что больше всего бесит в работе, часто ответ не про клиент",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeeX8ZNm0mv",
-      "views": 4,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Если спросить владельца салона, что больше всего бесит в работе, часто ответ не про клиент"
     },
     {
       "threads_id": "18139314649615750",
       "posted_at": "2026-10-15T03:22:06+00:00",
       "topic": "first-clients",
-      "text": "Первых клиентов ищу сам, без рекламы, вот прямо здесь.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/Def-zzHDNpz",
-      "views": 11,
-      "likes": 0,
-      "replies": 4,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Первых клиентов ищу сам, без рекламы, вот прямо здесь."
     },
     {
       "threads_id": "18028402658916251",
       "posted_at": "2026-10-15T06:22:39+00:00",
       "topic": "price-question",
-      "text": "Меня спрашивают «сколько стоит», ещё не рассказав, что за бизнес.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DegTeLWESqP",
-      "views": 12,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Меня спрашивают «сколько стоит», ещё не рассказав, что за бизнес."
     },
     {
       "threads_id": "18093338729448362",
       "posted_at": "2026-10-15T12:22:51+00:00",
       "topic": "reviews",
-      "text": "Заметил, что люди больше верят коротким видео от владельца, чем красивой рекламе.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/Deg8smalKac",
-      "views": 3,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Заметил, что люди больше верят коротким видео от владельца, чем красивой рекламе."
     },
     {
       "threads_id": "18109653068265560",
       "posted_at": "2026-10-16T03:21:46+00:00",
       "topic": "start-small",
-      "text": "Не надо автоматизировать всё сразу. Я бы начал с одной вещи, которая раздражает больше все",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeijlZPm6hm",
-      "views": 17,
-      "likes": 0,
-      "replies": 2,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Не надо автоматизировать всё сразу. Я бы начал с одной вещи, которая раздражает больше все"
     },
     {
       "threads_id": "17973446673154059",
       "posted_at": "2026-10-16T06:23:49+00:00",
       "topic": "kyrgyz-replies",
-      "text": "Клиент пишет на кыргызском, а ему отвечают на русском, потому что так привыкли. Мелочь, но",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/Dei4Z5SHFst",
-      "views": 30,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Клиент пишет на кыргызском, а ему отвечают на русском, потому что так привыкли. Мелочь, но"
     },
     {
       "threads_id": "18218673718345721",
       "posted_at": "2026-10-16T12:24:37+00:00",
       "topic": "no-reply-weekend",
-      "text": "Суббота, вечер. Человек выбирает, в какой салон записаться на завтра, пишет в три места.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DejhtVRIB-a",
-      "views": 22,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Суббота, вечер. Человек выбирает, в какой салон записаться на завтра, пишет в три места."
     },
     {
       "threads_id": "18114405754859418",
       "posted_at": "2026-10-17T03:22:42+00:00",
       "topic": "hours-unknown",
-      "text": "Знакомая рассказала: приехала в мастерскую к семи, а там закрыто. В Instagram часы работы ",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DelIeCxFRf_",
-      "views": 29,
-      "likes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Знакомая рассказала: приехала в мастерскую к семи, а там закрыто. В Instagram часы работы "
     },
     {
       "threads_id": "17962853586213731",
       "posted_at": "2026-10-17T06:22:19+00:00",
       "topic": "link-in-bio",
-      "text": "Зашёл в профиль кондитерской, хотел заказать торт. Фото красивые, а куда писать, непонятно",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeldBqGnAla",
-      "views": 7,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Зашёл в профиль кондитерской, хотел заказать торт. Фото красивые, а куда писать, непонятно"
     },
     {
       "threads_id": "18111080606182008",
       "posted_at": "2026-10-17T12:23:03+00:00",
       "topic": "client-asks-twice",
-      "text": "Клиент спрашивает цену. Ему отвечают про адрес. Он спрашивает ещё раз, ему пишут «уточню».",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DemGUuGkX97",
-      "views": 11,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Клиент спрашивает цену. Ему отвечают про адрес. Он спрашивает ещё раз, ему пишут «уточню»."
     },
     {
       "threads_id": "18108095573127635",
       "posted_at": "2026-10-18T03:22:15+00:00",
       "topic": "lost-in-notes",
-      "text": "Видел у знакомой мастерицы тетрадку с заказами. Половина страниц в кофе, одна вырвана.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DentNgLFH61",
-      "views": 10,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Видел у знакомой мастерицы тетрадку с заказами. Половина страниц в кофе, одна вырвана."
     },
     {
       "threads_id": "17954831625037504",
       "posted_at": "2026-10-18T06:22:48+00:00",
       "topic": "no-time-for-content",
-      "text": "«Сделаем пост, когда будет время». Знакомо?)",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeoB34mnHt8",
-      "views": 14,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "«Сделаем пост, когда будет время». Знакомо?)"
     },
     {
       "threads_id": "18476110780112818",
       "posted_at": "2026-10-18T12:22:51+00:00",
       "topic": "dm-spam",
-      "text": "Открыл директ знакомого магазина. Сверху реклама «раскрутки», ниже боты, ещё ниже какой-то",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeorFCKm-xU",
-      "views": 19,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Открыл директ знакомого магазина. Сверху реклама «раскрутки», ниже боты, ещё ниже какой-то"
     },
     {
       "threads_id": "18031930637680923",
       "posted_at": "2026-10-19T03:22:30+00:00",
       "topic": "holiday-rush",
-      "text": "Перед праздниками у цветочных и кондитерских телефон не замолкает. Отвечать некогда, надо ",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeqSCY8jXA4",
-      "views": 23,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Перед праздниками у цветочных и кондитерских телефон не замолкает. Отвечать некогда, надо "
     },
     {
       "threads_id": "18497112088103083",
       "posted_at": "2026-10-19T06:26:37+00:00",
       "topic": "address-confusion",
-      "text": "«А где вы находитесь?» Спорим, этот вопрос у вас в каждом втором чате)",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeqnHo1FWmH",
-      "views": 1,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "«А где вы находитесь?» Спорим, этот вопрос у вас в каждом втором чате)"
     },
     {
       "threads_id": "18179893906435183",
       "posted_at": "2026-10-19T12:26:12+00:00",
       "topic": "price-list-pdf",
-      "text": "Попросил прайс в одной студии. Прислали PDF. На телефоне открылся мелко, листать неудобно,",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DerQRqTkekY",
-      "views": 14,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Попросил прайс в одной студии. Прислали PDF. На телефоне открылся мелко, листать неудобно,"
     },
     {
       "threads_id": "18118514887980940",
       "posted_at": "2026-10-20T03:21:49+00:00",
       "topic": "kids-center-parents",
-      "text": "Родители пишут в детский центр поздно вечером. Ребёнок наконец уснул, можно спокойно выбра",
-      "media_type": "TEXT_POST",
-      "url": "https://www.threads.com/@kelechek_ai/post/Des2w6Jm-_C",
-      "views": 37,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Родители пишут в детский центр поздно вечером. Ребёнок наконец уснул, можно спокойно выбра"
     },
     {
       "threads_id": "18119413136059832",
       "posted_at": "2026-10-20T06:22:45+00:00",
       "topic": "owner-on-vacation",
-      "text": "Знаю, как это бывает. Уехал на Иссык-Куль на пару дней, а телефон не отпускает. Каждый час",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DetLdaIkU_6",
-      "views": 76,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Знаю, как это бывает. Уехал на Иссык-Куль на пару дней, а телефон не отпускает. Каждый час"
     },
     {
       "threads_id": "18117856672810689",
       "posted_at": "2026-10-20T12:25:01+00:00",
       "topic": "reviews-fear",
-      "text": "Многие боятся просить отзывы. Вдруг напишут плохое, и все увидят.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/Det06t3FNJz",
-      "views": 8,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Многие боятся просить отзывы. Вдруг напишут плохое, и все увидят."
     },
     {
       "threads_id": "18106992826953867",
       "posted_at": "2026-10-21T03:22:20+00:00",
       "topic": "gift-certificates",
-      "text": "Перед праздниками спрашивают: «А у вас есть подарочный сертификат?» И часто в ответ «ну...",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DevbnDslNg0",
-      "views": 15,
-      "likes": 0,
-      "replies": 4,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Перед праздниками спрашивают: «А у вас есть подарочный сертификат?» И часто в ответ «ну..."
     },
     {
       "threads_id": "18107237305979582",
       "posted_at": "2026-10-21T06:23:17+00:00",
       "topic": "delivery-status",
-      "text": "«Где мой заказ?» Наверное, самый частый вопрос у всех, кто возит доставку по Бишкеку.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DevwUQWFa-w",
-      "views": 21,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "«Где мой заказ?» Наверное, самый частый вопрос у всех, кто возит доставку по Бишкеку."
     },
     {
       "threads_id": "17908735359579330",
       "posted_at": "2026-10-21T12:25:58+00:00",
       "topic": "ai-text-smell",
-      "text": "Честно, я сам узнаю текст от нейросети с первой строки. «В современном мире», три прилагат",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DewZ1oRkV3V",
-      "views": 40,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Честно, я сам узнаю текст от нейросети с первой строки. «В современном мире», три прилагат"
     },
     {
       "threads_id": "18005963810794614",
       "posted_at": "2026-10-22T03:22:31+00:00",
       "topic": "dry-admin-replies",
-      "text": "Клиент спрашивает: «Есть запись на субботу?» Админ отвечает «есть». И всё.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeyAbKaFMhK",
-      "views": 37,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Клиент спрашивает: «Есть запись на субботу?» Админ отвечает «есть». И всё."
     },
     {
       "threads_id": "17912034099550438",
       "posted_at": "2026-10-22T06:23:17+00:00",
       "topic": "competitor-copy",
-      "text": "Конкурент скопировал ваше оформление, цвета, даже фразы из постов. Обидно, понимаю.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DeyVG-3HFC9",
-      "views": 12,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Конкурент скопировал ваше оформление, цвета, даже фразы из постов. Обидно, понимаю."
     },
     {
       "threads_id": "18136419508730512",
       "posted_at": "2026-10-22T12:24:31+00:00",
       "topic": "instagram-vs-tiktok",
-      "text": "Instagram или TikTok? Если сил хватает только на одно, вопрос нормальный.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/Dey-cpOG7IP",
-      "views": 4,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Instagram или TikTok? Если сил хватает только на одно, вопрос нормальный."
     },
     {
       "threads_id": "17981668695124295",
       "posted_at": "2026-10-23T03:22:15+00:00",
       "topic": "prepayment-awkward",
-      "text": "Многим неловко просить предоплату. Вроде как не доверяешь человеку.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De0lL2hDR-k",
-      "views": 6,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Многим неловко просить предоплату. Вроде как не доверяешь человеку."
     },
     {
       "threads_id": "18448411039120386",
       "posted_at": "2026-10-23T06:23:37+00:00",
       "topic": "instagram-ban-fear",
-      "text": "Многие боятся, что за рекламу в Instagram аккаунт заблокируют.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De059TLnKgI",
-      "views": 36,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Многие боятся, что за рекламу в Instagram аккаунт заблокируют."
     },
     {
       "threads_id": "17990991660115224",
       "posted_at": "2026-10-23T12:27:04+00:00",
       "topic": "cheap-smm",
-      "text": "Наняли SMM подешевле. Через месяц пара постов, и все с картинками из интернета.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De1jjVpG7ny",
-      "views": 10,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Наняли SMM подешевле. Через месяц пара постов, и все с картинками из интернета."
     },
     {
       "threads_id": "18108574562460505",
       "posted_at": "2026-10-24T03:21:45+00:00",
       "topic": "unanswered-comments",
-      "text": "Вопрос «сколько стоит?» под постом, и неделю без ответа. Видели такое?",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De3J7Q7llb_",
-      "views": 22,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Вопрос «сколько стоит?» под постом, и неделю без ответа. Видели такое?"
     },
     {
       "threads_id": "17920685946240177",
       "posted_at": "2026-10-24T06:22:57+00:00",
       "topic": "birthday-greetings",
-      "text": "Клиент был у вас полгода назад. Сегодня у него день рождения, и ему написали банк, операто",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De3eqMlll-a",
-      "views": 32,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Клиент был у вас полгода назад. Сегодня у него день рождения, и ему написали банк, операто"
     },
     {
       "threads_id": "18118141978797515",
       "posted_at": "2026-10-24T12:22:28+00:00",
       "topic": "empty-highlights",
-      "text": "Захожу в профиль салона. Красивые фото, а где цены, адрес и как записаться, непонятно. Лис",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De4HzO3Gxa7",
-      "views": 12,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Захожу в профиль салона. Красивые фото, а где цены, адрес и как записаться, непонятно. Лис"
     },
     {
       "threads_id": "18134090005777426",
       "posted_at": "2026-10-25T03:22:50+00:00",
       "topic": "story-replies-lost",
-      "text": "На сторис отвечают: «а сколько?», «а есть мой размер?». Эти ответы падают в директ между д",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De5u1zSDu9J",
-      "views": 21,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "На сторис отвечают: «а сколько?», «а есть мой размер?». Эти ответы падают в директ между д"
     },
     {
       "threads_id": "18236550064325689",
       "posted_at": "2026-10-25T06:22:29+00:00",
       "topic": "wrong-audience-ads",
-      "text": "Запустили рекламу «на весь Бишкек». Сообщений много, а пишут не те: кто-то спрашивает про ",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De6Da6ymxFS",
-      "views": 21,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Запустили рекламу «на весь Бишкек». Сообщений много, а пишут не те: кто-то спрашивает про "
     },
     {
       "threads_id": "18120055021960113",
       "posted_at": "2026-10-25T12:22:51+00:00",
       "topic": "trial-fear",
-      "text": "«Попробовать ИИ? А вдруг клиенты поймут, что это бот, и обидятся».",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De6spAnFDfY",
-      "views": 29,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "«Попробовать ИИ? А вдруг клиенты поймут, что это бот, и обидятся»."
     },
     {
       "threads_id": "18108719111256110",
       "posted_at": "2026-10-26T03:22:01+00:00",
       "topic": "order-mistakes",
-      "text": "Клиент написал заказ в WhatsApp, менеджер переписал в тетрадь. Не тот размер, не тот адрес",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De8TkTMAOkB",
-      "views": 25,
-      "likes": 0,
-      "replies": 6,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Клиент написал заказ в WhatsApp, менеджер переписал в тетрадь. Не тот размер, не тот адрес"
     },
     {
       "threads_id": "18032187119886524",
       "posted_at": "2026-10-26T06:26:17+00:00",
       "topic": "subscription-renewal",
-      "text": "Абонемент в зал закончился неделю назад. Клиент не продлил. Не потому что не хочет, просто",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De8oogym-vy",
-      "views": 50,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Абонемент в зал закончился неделю назад. Клиент не продлил. Не потому что не хочет, просто"
     },
     {
       "threads_id": "17888401032688252",
       "posted_at": "2026-10-26T09:22:24+00:00",
       "topic": "no-faq-pinned",
-      "text": "«Где вы находитесь?», «До скольки работаете?», «Есть доставка?» Каждый день одно и то же п",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De88yWnGyq_",
-      "views": 9,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "«Где вы находитесь?», «До скольки работаете?», «Есть доставка?» Каждый день одно и то же п"
     },
     {
       "threads_id": "17912873547489717",
       "posted_at": "2026-10-26T16:20:40+00:00",
       "topic": "lost-leads-silent",
-      "text": "Потерянную заявку не видно ни в одном отчёте. Человек написал, не дождался и ушёл молча. В",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De9spzylJhu",
-      "views": 6,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Потерянную заявку не видно ни в одном отчёте. Человек написал, не дождался и ушёл молча. В"
     },
     {
       "threads_id": "18121072729967245",
       "posted_at": "2026-10-27T03:22:45+00:00",
       "topic": "upsell-missing",
-      "text": "Клиент пришёл на стрижку. Про укладку и уход ему никто не сказал. Сам он не спросит.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De-4a50De9C",
-      "views": 8,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Клиент пришёл на стрижку. Про укладку и уход ему никто не сказал. Сам он не спросит."
     },
     {
       "threads_id": "18130385623696591",
       "posted_at": "2026-10-27T06:22:43+00:00",
       "topic": "payment-question",
-      "text": "«Можно переводом?» Простой вопрос. А человек ждёт ответа полдня и платит тому, кто ответил",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De_NBOCFQU2",
-      "views": 7,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "«Можно переводом?» Простой вопрос. А человек ждёт ответа полдня и платит тому, кто ответил"
     },
     {
       "threads_id": "18074779469583946",
       "posted_at": "2026-10-27T09:19:43+00:00",
       "topic": "abandoned-chats",
-      "text": "Спросил цену и пропал. Знакомо?",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/De_hRmtlilL",
-      "views": 7,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Спросил цену и пропал. Знакомо?"
     },
     {
       "threads_id": "17919939765466713",
       "posted_at": "2026-10-28T03:22:33+00:00",
       "topic": "double-booking",
-      "text": "Двое клиентов пришли на одно время. Запись была в блокноте, и кто-то вписал поверх.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfBdMfBlDSD",
-      "views": 31,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Двое клиентов пришли на одно время. Запись была в блокноте, и кто-то вписал поверх."
     },
     {
       "threads_id": "17911538589472960",
       "posted_at": "2026-10-28T06:22:30+00:00",
       "topic": "out-of-stock-silence",
-      "text": "Спросили товар, его нет. Ответили «нет в наличии» и всё. Через неделю товар пришёл, а чело",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfBxyjiFffb",
-      "views": 6,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Спросили товар, его нет. Ответили «нет в наличии» и всё. Через неделю товар пришёл, а чело"
     },
     {
       "threads_id": "18138910333716151",
       "posted_at": "2026-10-28T09:22:37+00:00",
       "topic": "corporate-orders",
-      "text": "Компания хочет заказать торт на 40 человек или подарки сотрудникам. Пишет в общий WhatsApp",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfCGZzZlZDc",
-      "views": 4,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Компания хочет заказать торт на 40 человек или подарки сотрудникам. Пишет в общий WhatsApp"
     },
     {
       "threads_id": "18038256854840546",
       "posted_at": "2026-10-29T03:23:07+00:00",
       "topic": "consultation-free-time",
-      "text": "Бесплатная консультация по телефону. Потом ещё одна. К вечеру понимаешь, что весь день отв",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfECDsNFrhV",
-      "views": 3,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Бесплатная консультация по телефону. Потом ещё одна. К вечеру понимаешь, что весь день отв"
     },
     {
       "threads_id": "17903415963672572",
       "posted_at": "2026-10-29T06:22:48+00:00",
       "topic": "referral-ask",
-      "text": "Довольный клиент готов вас порекомендовать. Но его никто не попросил, и он просто забыл.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfEWnTPlP3k",
-      "views": 9,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Довольный клиент готов вас порекомендовать. Но его никто не попросил, и он просто забыл."
     },
     {
       "threads_id": "17998309422058911",
       "posted_at": "2026-10-29T09:25:10+00:00",
       "topic": "group-chat-chaos",
-      "text": "Вся команда в одном WhatsApp-чате. Заказы, мемы, «кто закроет кассу» и голосовые. Задачу н",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfErfPEmysQ",
-      "views": 13,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Вся команда в одном WhatsApp-чате. Заказы, мемы, «кто закроет кассу» и голосовые. Задачу н"
     },
     {
       "threads_id": "18439111786178158",
       "posted_at": "2026-10-30T03:22:00+00:00",
       "topic": "instructions-after-purchase",
-      "text": "Купили у вас технику или косметику, пришли домой и не поняли, как пользоваться. Звонят. По",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfGmuTtnIaD",
-      "views": 12,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Купили у вас технику или косметику, пришли домой и не поняли, как пользоваться. Звонят. По"
     },
     {
       "threads_id": "17995727718058752",
       "posted_at": "2026-10-30T06:21:36+00:00",
       "topic": "slow-quote",
-      "text": "Человек спросил, сколько будет стоить кухня под его размеры. Ответ пришёл на следующий ден",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfG7Rx7FnW6",
-      "views": 2,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Человек спросил, сколько будет стоить кухня под его размеры. Ответ пришёл на следующий ден"
     },
     {
       "threads_id": "18137370379755145",
       "posted_at": "2026-10-30T09:22:29+00:00",
       "topic": "reviews-unanswered",
-      "text": "Захожу в 2ГИС, а там отзывы без ответа. Хорошие и плохие, всё висит месяцами.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfHP8GplarU",
-      "views": 6,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Захожу в 2ГИС, а там отзывы без ответа. Хорошие и плохие, всё висит месяцами."
     },
     {
       "threads_id": "17986712475083867",
       "posted_at": "2026-10-31T03:22:15+00:00",
       "topic": "discount-only",
-      "text": "Знакомый магазин живёт от акции до акции. Без скидки тишина, со скидкой очередь, а в конце",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfJLi6cDfbY",
-      "views": 8,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Знакомый магазин живёт от акции до акции. Без скидки тишина, со скидкой очередь, а в конце"
     },
     {
       "threads_id": "17969986674197123",
       "posted_at": "2026-10-31T06:22:15+00:00",
       "topic": "event-registration",
-      "text": "Объявили мастер-класс. Под постом «+», «я», «запишите маму», а потом в WhatsApp ещё десято",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfJgG9ploME",
-      "views": 7,
-      "likes": 0,
-      "replies": 2,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Объявили мастер-класс. Под постом «+», «я», «запишите маму», а потом в WhatsApp ещё десято"
     },
     {
       "threads_id": "18117995114107741",
       "posted_at": "2026-10-31T09:24:42+00:00",
       "topic": "inconsistent-answers",
-      "text": "Клиент спросил цену у одного менеджера, потом у другого. Ответы разные. Всё, доверия уже н",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfJ1Bg2G6xJ",
-      "views": 3,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Клиент спросил цену у одного менеджера, потом у другого. Ответы разные. Всё, доверия уже н"
     },
     {
       "threads_id": "18358379800218420",
       "posted_at": "2026-11-01T03:21:27+00:00",
       "topic": "contract-paperwork",
-      "text": "Договор и счёт каждый раз собирают вручную из старого файла. В итоге в реквизитах чужое на",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfLwRFqlbEs",
-      "views": 42,
-      "likes": 0,
-      "replies": 2,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Договор и счёт каждый раз собирают вручную из старого файла. В итоге в реквизитах чужое на"
     },
     {
       "threads_id": "18096181688155262",
       "posted_at": "2026-11-01T06:22:14+00:00",
       "topic": "payment-screenshots",
-      "text": "Клиент прислал скрин перевода. Потом ещё один. К вечеру администратор листает чат и сверяе",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfME8PGFqJK",
-      "views": 4,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Клиент прислал скрин перевода. Потом ещё один. К вечеру администратор листает чат и сверяе"
     },
     {
       "threads_id": "17953390872296630",
       "posted_at": "2026-11-01T09:21:57+00:00",
       "topic": "hiring-no-response",
-      "text": "Ищут администратора уже месяц. Объявление на одном сайте, откликов почти нет.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfMZgkplkbY",
-      "views": 1,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Ищут администратора уже месяц. Объявление на одном сайте, откликов почти нет."
     },
     {
       "threads_id": "18043169408839608",
       "posted_at": "2026-11-02T10:53:25+00:00",
       "topic": "loyalty-paper-cards",
-      "text": "Бумажная карточка «десятый кофе в подарок». Девятая отметка уже есть, а карточка осталась ",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfPIxKCm6ff",
-      "views": 9,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Бумажная карточка «десятый кофе в подарок». Девятая отметка уже есть, а карточка осталась "
     },
     {
       "threads_id": "18134134552732171",
       "posted_at": "2026-11-02T15:34:05+00:00",
       "topic": "measurements-visit",
-      "text": "Замерщик приезжает по адресу, а клиент живёт в соседнем доме. Адрес записали на бумажке со",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfPo4owILnF",
-      "views": 3,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Замерщик приезжает по адресу, а клиент живёт в соседнем доме. Адрес записали на бумажке со"
     },
     {
       "threads_id": "18097833629151748",
       "posted_at": "2026-11-02T19:25:32+00:00",
       "topic": "price-negotiation",
-      "text": "«А если два возьму, скинете?» И менеджер сразу скидывает, лишь бы не потерять.",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfQDXzuIDU9",
-      "views": 15,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "«А если два возьму, скинете?» И менеджер сразу скидывает, лишь бы не потерять."
     },
     {
       "threads_id": "17954266170313724",
       "posted_at": "2026-11-03T10:44:24+00:00",
       "topic": "client-history-forgotten",
-      "text": "Постоянная клиентка пришла в пятый раз. А её снова спрашивают, как зовут и что делали в пр",
-      "media_type": "IMAGE",
-      "url": "https://www.threads.com/@kelechek_ai/post/DfRsh75kV7A",
-      "views": 10,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0
+      "text": "Постоянная клиентка пришла в пятый раз. А её снова спрашивают, как зовут и что делали в пр"
     }
   ],
   "instagram": {
-    "updated_at": "2026-11-29T17:41:21+00:00",
+    "updated_at": "2026-11-30T13:23:36+00:00",
     "reels": [
       {
         "ig_media_id": "18091979288669737",
@@ -1457,7 +750,7 @@
         "comments": 0,
         "url": "https://www.instagram.com/reel/DfnT8c2FGjo/",
         "views": 1,
-        "reach": 2,
+        "reach": 3,
         "saved": 0,
         "shares": 0
       },
@@ -1824,6 +1117,29 @@
         "likes": 0,
         "comments": 0,
         "url": "https://www.instagram.com/reel/DgTKQwuTzLG/",
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0
+      },
+      {
+        "ig_media_id": "18245012014316094",
+        "posted_at": "2026-11-29T21:20:20+00:00",
+        "topic": "video-brief",
+        "text": "Перед тем как заказывать видео, ответьте себе на пару вопросов.\n\nГде его будут смотреть? Н",
+        "style": {
+          "theme": "emerald",
+          "deco": "grid",
+          "sub": "box",
+          "exit": "lift",
+          "layout": "classic",
+          "cut": "punchy",
+          "hook": "rise",
+          "end": "classic"
+        },
+        "likes": 0,
+        "comments": 0,
+        "url": "https://www.instagram.com/reel/DgVx3MnBjnp/",
         "views": 0,
         "reach": 0,
         "saved": 0,
