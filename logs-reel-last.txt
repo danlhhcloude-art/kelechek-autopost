@@ -9,9 +9,7 @@ Reels: пропускаю повтор: тема «meeting» уже была
 Reels: пропускаю повтор: тема «ai-video» уже была
 Reels: пропускаю повтор: тема «honest» уже была
 reels.json пуст, беру текст поста из posts.json
-Музыка: kmacleod-wallpaper.mp3 «Wallpaper» Kevin MacLeod (incompetech.com), CC BY 4.0
-Фон по планам: scrolling social media phone -> pixabay-169445; robot artificial intelligence -> pixabay-170305
-Ролик собран в промо-стиле: /home/runner/work/kelechek-autopost/kelechek-autopost/out/reel.mp4 (19.4 сек)
-Аккаунт Instagram: kelechek_ai (17841450597787743)
-Ролик выложен: https://raw.githubusercontent.com/danlhhcloude-art/kelechek-autopost/c0b749408e2fb24a2e8c171f92bb5b307aed003d/media/reel-20261114-184538.mp4
-Instagram не принял видео: {'status_code': 'ERROR', 'status': 'ERROR', 'id': '18090979214686593'}
+Музыка: kmacleod-life-of-riley.mp3 «Life of Riley» Kevin MacLeod (incompetech.com), CC BY 4.0
+Фон по планам: customer paying in shop -> pixabay-99674; woman texting on phone -> pixabay-38084
+Ролик собран в промо-стиле: /home/runner/work/kelechek-autopost/kelechek-autopost/out/reel.mp4 (16.2 сек)
+Токен Instagram не работает: 400 {"error":{"message":"Error validating access token: Session has expired on Monday, 30-Nov-26 07:35:30 PST. The current time is Monday, 30-Nov-26 19:49:08 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"A2gVvaBtOrRwScOeO1Pv2Vf"}}
