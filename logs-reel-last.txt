@@ -11,5 +11,5 @@ Reels: пропускаю повтор: тема «honest» уже была
 reels.json пуст, беру текст поста из posts.json
 Музыка: kmacleod-life-of-riley.mp3 «Life of Riley» Kevin MacLeod (incompetech.com), CC BY 4.0
 Фон по планам: customer paying in shop -> pixabay-15421; woman texting on phone -> pixabay-63239
-Ролик собран в промо-стиле: /home/runner/work/kelechek-autopost/kelechek-autopost/out/reel.mp4 (17.9 сек)
-Токен Instagram не работает: 400 {"error":{"message":"Error validating access token: Session has expired on Monday, 30-Nov-26 07:35:30 PST. The current time is Saturday, 12-Dec-26 21:13:22 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"Af54TuodiQJk_oZSfDC-z6v"}}
+Ролик собран в промо-стиле: /home/runner/work/kelechek-autopost/kelechek-autopost/out/reel.mp4 (16.2 сек)
+Токен Instagram не работает: 400 {"error":{"message":"Error validating access token: Session has expired on Monday, 30-Nov-26 07:35:30 PST. The current time is Sunday, 13-Dec-26 20:23:00 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AOjoK1fZvaWlrTfga8KWX36"}}
