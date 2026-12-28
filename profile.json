@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-21T09:33:51+00:00",
+  "updated_at": "2026-12-28T10:18:03+00:00",
   "threads": {
     "profile": {
-      "error": "Error validating access token: Session has expired on Monday, 30-Nov-26 01:46:00 PST. The current time is Monday, 21-Dec-26 01:33:52 PST."
+      "error": "Error validating access token: Session has expired on Monday, 30-Nov-26 01:46:00 PST. The current time is Monday, 28-Dec-26 02:18:03 PST."
     },
     "week": {
-      "error": "Error validating access token: Session has expired on Monday, 30-Nov-26 01:46:00 PST. The current time is Monday, 21-Dec-26 01:33:52 PST."
+      "error": "Error validating access token: Session has expired on Monday, 30-Nov-26 01:46:00 PST. The current time is Monday, 28-Dec-26 02:18:03 PST."
     }
   },
   "instagram": {
     "profile": {
-      "error": "Error validating access token: Session has expired on Monday, 30-Nov-26 07:35:30 PST. The current time is Monday, 21-Dec-26 01:33:52 PST."
+      "error": "Error validating access token: Session has expired on Monday, 30-Nov-26 07:35:30 PST. The current time is Monday, 28-Dec-26 02:18:03 PST."
     },
     "week": {
-      "error": "Error validating access token: Session has expired on Monday, 30-Nov-26 07:35:30 PST. The current time is Monday, 21-Dec-26 01:33:52 PST."
+      "error": "Error validating access token: Session has expired on Monday, 30-Nov-26 07:35:30 PST. The current time is Monday, 28-Dec-26 02:18:03 PST."
     },
     "recent": []
   }
